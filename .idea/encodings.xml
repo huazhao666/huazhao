@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/huaZhao-adapter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-adapter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-application/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-application/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-bootstrap/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-bootstrap/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-domain/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-domain/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-infrastructure/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-provider/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/huaZhao-provider/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
